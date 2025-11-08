@@ -1,0 +1,1 @@
+# silver-resources-template-1.21.8
